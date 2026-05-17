@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI Side Hustle Starter Map - Complete All-In-One Package</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --accent: #FF6B35;
+  --accent-dark: #E85A24;
+  --ink: #1A1A2E;
+  --paper: #FFFDF9;
+  --muted: #6B7280;
+  --light: #F3F4F6;
+  --success: #10B981;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 12mm;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+  margin: 0;
+  padding: 0;
+}
+
+@media screen {
+  html { background: #d0d0d0; }
+  body { margin: 0; padding: 20px 0; }
+  body > section, body > .content-section {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 20px;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+}
+
+/* COVER PAGE */
+.cover {
+  min-height: 268mm;
+  background: linear-gradient(135deg, var(--ink) 0%, #16213E 50%, #0F3460 100%);
+  color: white;
+  padding: 20mm 18mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+}
+
+.cover::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -30%;
+  width: 80%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(255,107,53,0.15) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.cover::after {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  left: -20%;
+  width: 60%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(255,140,66,0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.cover-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 9pt;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 16mm;
+}
+
+.cover h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32pt;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 8mm 0;
+  color: white;
+}
+
+.cover h1 span {
+  color: var(--accent);
+}
+
+.cover-subtitle {
+  font-size: 13pt;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.85);
+  margin: 0 0 20mm 0;
+  max-width: 140mm;
+}
+
+.cover-meta {
+  position: absolute;
+  bottom: 18mm;
+  left: 18mm;
+  right: 18mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.meta-stats {
+  display: flex;
+  gap: 15mm;
+}
+
+.meta-stat {
+  text-align: center;
+}
+
+.meta-stat .num {
+  font-size: 24pt;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.meta-stat .lbl {
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.6);
+  margin-top: 2mm;
+}
+
+.cover-info {
+  font-size: 8pt;
+  color: rgba(255,255,255,0.5);
+  text-align: right;
+  line-height: 1.6;
+}
+
+/* CONTENT SECTION */
+.content-section {
+  padding: 16mm 18mm;
+  page-break-after: always;
+  position: relative;
+}
+
+.content-section:last-child {
+  page-break-after: auto;
+}
+
+/* TYPOGRAPHY */
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 8mm 0;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 14pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 10mm 0 6mm 0;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 11.5pt;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 8mm 0 4mm 0;
+}
+
+p {
+  margin: 0 0 5mm 0;
+}
+
+.lead {
+  font-size: 11pt;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 10mm;
+}
+
+/* SECTION HEADER */
+.section-header {
+  margin-bottom: 10mm;
+}
+
+.section-num {
+  display: block;
+  font-size: 8pt;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 3mm;
+}
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20pt;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  margin: 0 0 4mm 0;
+}
+
+.section-line {
+  width: 40mm;
+  height: 3pt;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* CHECKLIST */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 4mm;
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid #f3f4f6;
+}
+
+.checklist li:last-child {
+  border-bottom: none;
+}
+
+.check-box {
+  width: 4mm;
+  height: 4mm;
+  border: 1.5pt solid var(--accent);
+  border-radius: 1pt;
+  flex-shrink: 0;
+  margin-top: 1mm;
+}
+
+/* TABLES */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  margin: 6mm 0;
+}
+
+.data-table th {
+  background: var(--ink);
+  color: white;
+  padding: 3mm 4mm;
+  text-align: left;
+  font-weight: 600;
+}
+
+.data-table td {
+  padding: 2.5mm 4mm;
+  border-bottom: 0.5pt solid #e5e7eb;
+  vertical-align: top;
+}
+
+.data-table tr:nth-child(even) td {
+  background: var(--light);
+}
+
+/* CARDS */
+.card {
+  background: white;
+  border: 1pt solid #e5e7eb;
+  border-radius: 4pt;
+  padding: 5mm;
+  margin-bottom: 5mm;
+}
+
+.card-accent {
+  border-left: 3pt solid var(--accent);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6mm;
+  margin: 6mm 0;
+}
+
+.card h3 {
+  margin-bottom: 2mm;
+  font-size: 10.5pt;
+}
+
+/* BADGES */
+.badge {
+  display: inline-block;
+  padding: 1.5pt 5pt;
+  border-radius: 3pt;
+  font-size: 7pt;
+  font-weight: 600;
+}
+
+.badge-primary {
+  background: var(--accent);
+  color: white;
+}
+
+.badge-success {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+/* SCRIPT BLOCK */
+.script-block {
+  background: #1f2937;
+  color: #f9fafb;
+  border-radius: 4pt;
+  padding: 5mm;
+  margin: 5mm 0;
+  font-size: 9pt;
+  line-height: 1.5;
+}
+
+.script-block .label {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2mm;
+}
+
+.script-block p {
+  margin-bottom: 2mm;
+}
+
+.script-block p:last-child {
+  margin-bottom: 0;
+}
+
+/* WORKSHEET */
+.worksheet {
+  background: #fffbeb;
+  border: 1pt dashed #f59e0b;
+  border-radius: 4pt;
+  padding: 5mm;
+  margin: 5mm 0;
+}
+
+.worksheet-header {
+  font-weight: 700;
+  color: #92400e;
+  margin-bottom: 3mm;
+  font-size: 10pt;
+}
+
+.worksheet-lines {
+  border-bottom: 0.5pt solid #d1d5db;
+  height: 10mm;
+  margin-bottom: 1.5mm;
+}
+
+.worksheet-lines:last-child {
+  border-bottom: none;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  padding-left: 10mm;
+  margin: 5mm 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 2.5mm;
+  top: 2mm;
+  bottom: 2mm;
+  width: 1.5pt;
+  background: linear-gradient(to bottom, var(--accent), var(--accent-dark));
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 6mm;
+  padding-left: 7mm;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -8mm;
+  top: 1.5mm;
+  width: 6pt;
+  height: 6pt;
+  background: var(--accent);
+  border-radius: 50%;
+  border: 1.5pt solid white;
+  box-shadow: 0 0 0 1.5pt var(--accent);
+}
+
+.timeline-date {
+  font-size: 7.5pt;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1mm;
+}
+
+.timeline-title {
+  font-size: 10.5pt;
+  font-weight: 600;
+  margin-bottom: 1.5mm;
+}
+
+/* PRICING BOX */
+.pricing-box {
+  background: linear-gradient(135deg, var(--ink), #16213E);
+  color: white;
+  border-radius: 4pt;
+  padding: 6mm;
+  margin: 5mm 0;
+}
+
+.pricing-tier {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3mm 0;
+  border-bottom: 0.5pt solid rgba(255,255,255,0.2);
+}
+
+.pricing-tier:last-child {
+  border-bottom: none;
+}
+
+.pricing-tier-name {
+  font-weight: 600;
+  font-size: 9.5pt;
+}
+
+.pricing-tier-price {
+  font-size: 12pt;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+/* INSIGHT CALLOUT */
+.insight {
+  background: #fffbeb;
+  border-left: 3pt solid var(--accent);
+  padding: 4mm 5mm;
+  margin: 5mm 0;
+}
+
+.insight .label {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2mm;
+}
+
+.insight p {
+  font-size: 9.5pt;
+  margin: 0;
+}
+
+/* SCORECARD */
+.scorecard {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 0;
+  border: 1pt solid #e5e7eb;
+  border-radius: 4pt;
+  overflow: hidden;
+  margin: 5mm 0;
+  font-size: 8.5pt;
+}
+
+.scorecard-header {
+  background: var(--ink);
+  color: white;
+  padding: 3mm;
+  font-weight: 600;
+  text-align: center;
+}
+
+.scorecard-header:first-child {
+  text-align: left;
+}
+
+.scorecard-row {
+  display: contents;
+}
+
+.scorecard-row > * {
+  padding: 2.5mm 3mm;
+  border-bottom: 0.5pt solid #e5e7eb;
+  display: flex;
+  align-items: center;
+}
+
+.scorecard-row:nth-child(even) > *:not(:first-child) {
+  background: var(--light);
+}
+
+.scorecard-row:last-child > * {
+  border-bottom: none;
+}
+
+/* NUMBERED LIST */
+.numbered-list {
+  counter-reset: item;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.numbered-list li {
+  counter-increment: item;
+  display: flex;
+  gap: 3mm;
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid #f3f4f6;
+}
+
+.numbered-list li::before {
+  content: counter(item);
+  width: 5mm;
+  height: 5mm;
+  background: var(--accent);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7pt;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 0.5mm;
+}
+
+/* MINIMAL TABLE */
+.minimal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 5mm 0;
+}
+
+.minimal-table th {
+  text-align: left;
+  padding: 2.5mm 0;
+  border-bottom: 1.5pt solid var(--ink);
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.minimal-table td {
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid #e5e7eb;
+  font-size: 9pt;
+}
+
+/* CTA SECTION */
+.cta-section {
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  color: white;
+  border-radius: 4pt;
+  padding: 8mm;
+  text-align: center;
+  margin: 6mm 0;
+}
+
+.cta-section h2 {
+  color: white;
+  margin-bottom: 3mm;
+}
+
+.cta-section p {
+  opacity: 0.9;
+  margin-bottom: 5mm;
+  font-size: 9.5pt;
+}
+
+.cta-price {
+  font-size: 24pt;
+  font-weight: 800;
+  margin-bottom: 5mm;
+}
+
+.cta-price span {
+  font-size: 12pt;
+  font-weight: 400;
+}
+
+/* CONCLUSION */
+.conclusion {
+  background: var(--ink);
+  color: white;
+  border-radius: 4pt;
+  padding: 6mm;
+  margin: 6mm 0;
+}
+
+.conclusion h3 {
+  color: white;
+  margin-bottom: 3mm;
+}
+
+.conclusion p {
+  opacity: 0.9;
+  margin: 0;
+  font-size: 9.5pt;
+}
+
+/* TABLE OF CONTENTS */
+.toc {
+  margin: 0;
+  padding: 0;
+}
+
+.toc-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid #e5e7eb;
+  font-size: 9.5pt;
+}
+
+.toc-item a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.toc-dots {
+  flex: 1;
+  margin: 0 3mm;
+  border-bottom: 0.5pt dotted #d1d5db;
+}
+
+/* TWO COLUMN */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6mm;
+}
+
+/* THREE COLUMN */
+.three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5mm;
+}
+
+/* FINAL PAGE */
+.final-page {
+  text-align: center;
+  padding: 25mm 18mm;
+  min-height: 268mm;
+}
+
+.final-page h1 {
+  font-size: 26pt;
+  margin-bottom: 6mm;
+}
+
+.final-page p {
+  font-size: 11pt;
+  color: var(--muted);
+  max-width: 110mm;
+  margin: 0 auto 6mm;
+}
+
+/* NEXT STEPS BOX */
+.next-steps {
+  background: var(--light);
+  border-radius: 4pt;
+  padding: 6mm;
+  margin: 8mm 0;
+  text-align: left;
+}
+
+.next-steps h3 {
+  margin-top: 0;
+}
+
+.next-steps ol {
+  margin: 0;
+  padding-left: 6mm;
+}
+
+.next-steps li {
+  margin-bottom: 3mm;
+  font-size: 9.5pt;
+}
+
+/* BONUS PAGE */
+.bonus-card {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+  color: white;
+  border-radius: 4pt;
+  padding: 8mm;
+  margin: 6mm 0;
+  text-align: center;
+}
+
+.bonus-card h2 {
+  color: white;
+  margin-bottom: 4mm;
+}
+
+.bonus-card p {
+  opacity: 0.9;
+  margin-bottom: 5mm;
+}
+</style>
+</head>
+<body>
+
+<!-- ========== COVER PAGE ========== -->
+<section class="cover">
+  <div class="cover-badge">Complete All-In-One Package</div>
+  <h1>The AI Side Hustle<br><span>Starter Map</span></h1>
+  <p class="cover-subtitle">Pick a Simple AI-Powered Service You Can Sell in 7 Days. Everything you need to launch your profitable side hustle in one document.</p>
+
+  <div class="cover-meta">
+    <div class="meta-stats">
+      <div class="meta-stat">
+        <div class="num">22</div>
+        <div class="lbl">Pages</div>
+      </div>
+      <div class="meta-stat">
+        <div class="num">10</div>
+        <div class="lbl">Core Sections</div>
+      </div>
+      <div class="meta-stat">
+        <div class="num">7</div>
+        <div class="lbl">Day Launch Plan</div>
+      </div>
+    </div>
+    <div class="cover-info">
+      COMPLETE ALL-IN-ONE<br>
+      Version 1.0 | 2026
+    </div>
+  </div>
+</section>
+
+<!-- ========== TABLE OF CONTENTS ========== -->
+<section class="content-section">
+  <h1>Table of Contents</h1>
+  <p class="lead">Your complete roadmap to launching an AI-powered side hustle. This All-In-One document contains everything you need.</p>
+
+  <nav class="toc">
+    <div class="toc-item">
+      <a href="#sec1">1. AI Side Hustle Selector</a>
+      <span class="toc-dots"></span>
+      <span>4</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec2">2. Service Idea Scorecard</a>
+      <span class="toc-dots"></span>
+      <span>6</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec3">3. Beginner-Friendly Offer Menu</a>
+      <span class="toc-dots"></span>
+      <span>8</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec4">4. Client Outreach Scripts</a>
+      <span class="toc-dots"></span>
+      <span>10</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec5">5. Delivery Checklist</a>
+      <span class="toc-dots"></span>
+      <span>12</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec6">6. Pricing Starter Guide</a>
+      <span class="toc-dots"></span>
+      <span>14</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec7">7. Sample Packages</a>
+      <span class="toc-dots"></span>
+      <span>16</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec8">8. First Client Action Plan</a>
+      <span class="toc-dots"></span>
+      <span>18</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec9">9. Portfolio Builder Worksheet</a>
+      <span class="toc-dots"></span>
+      <span>19</span>
+    </div>
+    <div class="toc-item">
+      <a href="#sec10">10. 7-Day Launch Map</a>
+      <span class="toc-dots"></span>
+      <span>21</span>
+    </div>
+  </nav>
+
+  <div class="insight" style="margin-top: 12mm;">
+    <div class="label">How to Use This Map</div>
+    <p>Work through each section in order. Complete the worksheets before moving forward. Your completed scorecard and selected service from Sections 1-2 will inform all your subsequent decisions.</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 1: AI SIDE HUSTLE SELECTOR ========== -->
+<section class="content-section" id="sec1">
+  <div class="section-header">
+    <span class="section-num">Section 1</span>
+    <h2 class="section-title">AI Side Hustle Selector</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Not sure which AI service to offer? This selector helps you match your skills, available time, and budget to the perfect side hustle opportunity.</p>
+
+  <h3>Step 1: Assess Your Starting Point</h3>
+  <p>Answer these questions honestly to identify your best-fit AI side hustle:</p>
+
+  <div class="card-grid">
+    <div class="card card-accent">
+      <h3>Time Available</h3>
+      <ul class="checklist" style="font-size: 9pt;">
+        <li><div class="check-box"></div> Less than 5 hrs/week (start simple)</li>
+        <li><div class="check-box"></div> 5-10 hrs/week (moderate complexity)</li>
+        <li><div class="check-box"></div> 10-20 hrs/week (full service)</li>
+        <li><div class="check-box"></div> 20+ hrs/week (premium tier)</li>
+      </ul>
+    </div>
+
+    <div class="card card-accent">
+      <h3>Technical Comfort</h3>
+      <ul class="checklist" style="font-size: 9pt;">
+        <li><div class="check-box"></div> Complete beginner (AI tools only)</li>
+        <li><div class="check-box"></div> Basic tech skills (Can use ChatGPT, etc.)</li>
+        <li><div class="check-box"></div> Intermediate (Basic coding/scripting)</li>
+        <li><div class="check-box"></div> Advanced (Custom solutions)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card card-accent">
+      <h3>Budget for Tools</h3>
+      <ul class="checklist" style="font-size: 9pt;">
+        <li><div class="check-box"></div> $0 (free tiers only)</li>
+        <li><div class="check-box"></div> $20-50/month</li>
+        <li><div class="check-box"></div> $50-100/month</li>
+        <li><div class="check-box"></div> $100+/month (ready to invest)</li>
+      </ul>
+    </div>
+
+    <div class="card card-accent">
+      <h3>Target Clients</h3>
+      <ul class="checklist" style="font-size: 9pt;">
+        <li><div class="check-box"></div> Small businesses (local focus)</li>
+        <li><div class="check-box"></div> Startups & entrepreneurs</li>
+        <li><div class="check-box"></div> Mid-size companies</li>
+        <li><div class="check-box"></div> Any (not picky)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Step 2: Match Your Profile to These Services</h3>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Your Profile</th>
+        <th>Recommended Service</th>
+        <th>Difficulty</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Beginner + Limited Time + Low Budget</td>
+        <td>AI Content Writing & Editing</td>
+        <td><span class="badge badge-success">Easy</span></td>
+      </tr>
+      <tr>
+        <td>Intermediate + Moderate Time</td>
+        <td>AI-Powered Social Media Management</td>
+        <td><span class="badge badge-warning">Medium</span></td>
+      </tr>
+      <tr>
+        <td>Basic Tech + Small Business Focus</td>
+        <td>AI Chatbot Setup & Integration</td>
+        <td><span class="badge badge-warning">Medium</span></td>
+      </tr>
+      <tr>
+        <td>Advanced + Full-Time Commitment</td>
+        <td>AI Process Automation (No-Code/Low-Code)</td>
+        <td><span class="badge badge-info">Advanced</span></td>
+      </tr>
+      <tr>
+        <td>Creative + Visual Focus</td>
+        <td>AI Image Generation & Editing</td>
+        <td><span class="badge badge-success">Easy</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Your Selected Service</div>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Based on your answers above, write down your chosen AI service:</p>
+    <div class="worksheet-lines"></div>
+    <div class="worksheet-lines"></div>
+    <div class="worksheet-lines"></div>
+  </div>
+</section>
+
+<!-- ========== SECTION 2: SERVICE IDEA SCORECARD ========== -->
+<section class="content-section" id="sec2">
+  <div class="section-header">
+    <span class="section-num">Section 2</span>
+    <h2 class="section-title">Service Idea Scorecard</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Evaluate your top 3 service ideas using this scorecard. Score each from 1-5 (1=Low, 5=High) to find your highest-potential opportunity.</p>
+
+  <div class="scorecard">
+    <div class="scorecard-header">Evaluation Criteria</div>
+    <div class="scorecard-header">Service A</div>
+    <div class="scorecard-header">Service B</div>
+    <div class="scorecard-header">Service C</div>
+
+    <div class="scorecard-row">
+      <td><strong>Market Demand:</strong> How badly do clients need this?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Your Skill Level:</strong> How good are you at this?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Competition Level:</strong> Is the market too crowded?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Profit Potential:</strong> Can you charge $500+ per project?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Time to Deliver:</strong> Can you complete in under 1 week?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Repeat Business:</strong> Will clients come back?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Learning Curve:</strong> Can you be productive in 2 weeks?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row">
+      <td><strong>Tool Requirements:</strong> Can you start with free tools?</td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+      <td><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div><div class="check-box"></div></td>
+    </div>
+
+    <div class="scorecard-row" style="background: #f3f4f6;">
+      <td><strong>TOTAL SCORE</strong></td>
+      <td><strong>___/40</strong></td>
+      <td><strong>___/40</strong></td>
+      <td><strong>___/40</strong></td>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="label">Winner Selection</div>
+    <p>The service with the highest total score is your best bet. However, if the "Market Demand" or "Profit Potential" scores are 2 or below, reconsider whether this service can truly support a side hustle income.</p>
+  </div>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Your Winning Service</div>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Write your top-scoring service and why it won:</p>
+    <div class="worksheet-lines"></div>
+    <div class="worksheet-lines"></div>
+  </div>
+</section>
+
+<!-- ========== SECTION 3: BEGINNER-FRIENDLY OFFER MENU ========== -->
+<section class="content-section" id="sec3">
+  <div class="section-header">
+    <span class="section-num">Section 3</span>
+    <h2 class="section-title">Beginner-Friendly Offer Menu</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">These are proven AI services that beginners can start offering TODAY with minimal training and free tools.</p>
+
+  <h3>Category A: Content & Writing Services</h3>
+
+  <table class="minimal-table">
+    <thead>
+      <tr>
+        <th style="width: 32%;">Service</th>
+        <th style="width: 40%;">What You Deliver</th>
+        <th style="width: 28%;">Tools Needed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>AI Blog Post Writing</strong></td>
+        <td>1,500-word SEO-optimized article with headline, subheadings, meta description</td>
+        <td>ChatGPT, Grammarly</td>
+      </tr>
+      <tr>
+        <td><strong>AI Product Descriptions</strong></td>
+        <td>5 product descriptions (150 words each) optimized for e-commerce</td>
+        <td>ChatGPT, Canva</td>
+      </tr>
+      <tr>
+        <td><strong>AI Email Sequence</strong></td>
+        <td>5-email nurture sequence with subject lines and body copy</td>
+        <td>ChatGPT</td>
+      </tr>
+      <tr>
+        <td><strong>AI Social Media Posts</strong></td>
+        <td>30 posts for 1 month (LinkedIn, Twitter, or Instagram)</td>
+        <td>ChatGPT, Buffer</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Category B: Design & Visual Services</h3>
+
+  <table class="minimal-table">
+    <thead>
+      <tr>
+        <th style="width: 32%;">Service</th>
+        <th style="width: 40%;">What You Deliver</th>
+        <th style="width: 28%;">Tools Needed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>AI Headshot Enhancement</strong></td>
+        <td>10 professionally enhanced headshots with background variations</td>
+        <td>Midjourney, Photoshop</td>
+      </tr>
+      <tr>
+        <td><strong>AI Social Graphics</strong></td>
+        <td>10 branded graphics for social media (various formats)</td>
+        <td>DALL-E, Canva</td>
+      </tr>
+      <tr>
+        <td><strong>AI Logo Concepts</strong></td>
+        <td>5 unique logo concepts with 2 revisions each</td>
+        <td>Midjourney, Figma</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Category C: Automation & Technical Services</h3>
+
+  <table class="minimal-table">
+    <thead>
+      <tr>
+        <th style="width: 32%;">Service</th>
+        <th style="width: 40%;">What You Deliver</th>
+        <th style="width: 28%;">Tools Needed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>AI Chatbot Setup</strong></td>
+        <td>Custom chatbot trained on client data, integrated to their website</td>
+        <td>Chatbase, Intercom</td>
+      </tr>
+      <tr>
+        <td><strong>AI Workflow Automation</strong></td>
+        <td>3 automated workflows (e.g., lead capture, follow-up sequences)</td>
+        <td>Zapier, Make</td>
+      </tr>
+      <tr>
+        <td><strong>AI Research Report</strong></td>
+        <td>10-page research report on topic of choice with sources cited</td>
+        <td>Perplexity, ChatGPT</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="insight">
+    <div class="label">Pro Tip</div>
+    <p>Start with ONE service only. Master it, get testimonials, then expand. Trying to offer everything from day one spreads you thin and confuses potential clients.</p>
+  </div>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Your First Offer</div>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Select ONE service from the menu above that you will start with:</p>
+    <div class="worksheet-lines"></div>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Why this service? What makes you a good fit?</p>
+    <div class="worksheet-lines"></div>
+    <div class="worksheet-lines"></div>
+  </div>
+</section>
+
+<!-- ========== SECTION 4: CLIENT OUTREACH SCRIPTS ========== -->
+<section class="content-section" id="sec4">
+  <div class="section-header">
+    <span class="section-num">Section 4</span>
+    <h2 class="section-title">Client Outreach Scripts</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Cold outreach does not have to be awkward. These proven scripts help you reach potential clients via email, LinkedIn, and cold calling.</p>
+
+  <h3>Email Outreach Script: The Value-First Approach</h3>
+
+  <div class="script-block">
+    <div class="label">Subject Line Options</div>
+    <p>Quick [service type] for [company name]</p>
+    <p>Free [specific result] for [problem they have]</p>
+    <p>[Number] of hours saved: here is how</p>
+  </div>
+
+  <div class="script-block">
+    <div class="label">Email Body</div>
+    <p>Hi [Name],</p>
+    <p>I noticed [specific observation about their business or recent post].</p>
+    <p>I have been helping businesses like yours [specific result] using AI-powered [your service]. One client in your industry saw [specific metric improvement] after just [timeframe].</p>
+    <p>I would love to share a quick 15-minute strategy call where I can show you exactly how this could work for [their company name]. No obligation - just some ideas you might find valuable.</p>
+    <p>Would you be open to a quick chat this week?</p>
+    <p>Best,<br>[Your Name]</p>
+  </div>
+
+  <h3>LinkedIn Outreach Script</h3>
+
+  <div class="script-block">
+    <div class="label">Connection Request Note (300 characters max)</div>
+    <p>[First name], I help [target industry] teams automate their [pain point] using AI. Would love to connect and share how we are achieving [impressive result].</p>
+  </div>
+
+  <div class="script-block">
+    <div class="label">Follow-Up Message (After Connection)</div>
+    <p>Thanks for connecting, [Name]!</p>
+    <p>I came across [their company/recent post] and immediately thought of how AI could help with [their specific challenge].</p>
+    <p>Would you be open to a 10-minute call to explore if this could benefit [their company]? Happy to share some quick wins we have seen in similar businesses.</p>
+  </div>
+
+  <h3>Cold Call Script</h3>
+
+  <div class="script-block">
+    <div class="label">Opening</div>
+    <p>"Hi [Name], this is [Your Name]. I am calling because I help businesses like yours save [X hours/time] per week using AI automation. Do you have 2 minutes? I just wanted to ask a quick question about your current [process/service]..."</p>
+  </div>
+
+  <div class="script-block">
+    <div class="label">Qualifying Question</div>
+    <p>"If you could wave a magic wand and fix one thing about your [content creation/customer service/data management] process, what would it be?"</p>
+  </div>
+
+  <div class="script-block">
+    <div class="label">Close</div>
+    <p>"That makes total sense. We actually help companies solve exactly that problem. Would it be worth setting up a quick 15-minute call to show you exactly how we would approach yours?"</p>
+  </div>
+
+  <div class="insight">
+    <div class="label">Key Success Factor</div>
+    <p>The best outreach is personalized and shows you have done your homework. Generic templates get ignored. Specific observations get responses.</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 5: DELIVERY CHECKLIST ========== -->
+<section class="content-section" id="sec5">
+  <div class="section-header">
+    <span class="section-num">Section 5</span>
+    <h2 class="section-title">Delivery Checklist</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Professional delivery separates amateurs from pros. Use this checklist every time you complete a project to ensure consistent, high-quality results.</p>
+
+  <h3>Phase 1: Before You Start</h3>
+  <ul class="checklist" style="font-size: 9.5pt;">
+    <li><div class="check-box"></div> Confirm scope, timeline, and deliverables in writing</li>
+    <li><div class="check-box"></div> Collect all necessary access credentials securely</li>
+    <li><div class="check-box"></div> Set up project folder with organized structure</li>
+    <li><div class="check-box"></div> Define revision rounds (standard: 2 revisions included)</li>
+    <li><div class="check-box"></div> Set internal deadline (24-48 hrs before actual deadline)</li>
+  </ul>
+
+  <h3>Phase 2: During Production</h3>
+  <ul class="checklist" style="font-size: 9.5pt;">
+    <li><div class="check-box"></div> Document all client preferences and feedback</li>
+    <li><div class="check-box"></div> Use AI tools to generate first draft efficiently</li>
+    <li><div class="check-box"></div> Apply human touch: customize, refine, add unique value</li>
+    <li><div class="check-box"></div> Run quality checks before any delivery</li>
+    <li><div class="check-box"></div> Save all versions with clear naming conventions</li>
+    <li><div class="check-box"></div> Test all deliverables in client environment (if applicable)</li>
+  </ul>
+
+  <h3>Phase 3: Delivery</h3>
+  <ul class="checklist" style="font-size: 9.5pt;">
+    <li><div class="check-box"></div> Package files professionally (not loose attachments)</li>
+    <li><div class="check-box"></div> Include a README or instruction sheet</li>
+    <li><div class="check-box"></div> Send via your agreed delivery method</li>
+    <li><div class="check-box"></div> Summarize what was delivered in the email</li>
+    <li><div class="check-box"></div> Clearly state revision policy and next steps</li>
+  </ul>
+
+  <h3>Phase 4: Follow-Up</h3>
+  <ul class="checklist" style="font-size: 9.5pt;">
+    <li><div class="check-box"></div> Send check-in message 48 hours after delivery</li>
+    <li><div class="check-box"></div> Address any feedback or revisions promptly</li>
+    <li><div class="check-box"></div> Request feedback/testimonial if satisfied</li>
+    <li><div class="check-box"></div> Send thank-you for the opportunity</li>
+    <li><div class="check-box"></div> Discuss potential for future projects</li>
+  </ul>
+
+  <div class="card card-accent">
+    <h3>Revision Request Response Template</h3>
+    <p style="font-size: 8.5pt;">"Thank you for the feedback. I have implemented your requested changes [specifically what you changed]. The updated files are attached.</p>
+    <p style="font-size: 8.5pt; margin-bottom: 0;">Note: This is revision [1/2] of [X]. Let me know if you need anything else!"</p>
+  </div>
+
+  <div class="insight">
+    <div class="label">Pro Tip</div>
+    <p>Always over-deliver slightly on quality and timeline. A delighted client is worth 10x more than a merely satisfied one - they will refer friends and hire you again.</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 6: PRICING STARTER GUIDE ========== -->
+<section class="content-section" id="sec6">
+  <div class="section-header">
+    <span class="section-num">Section 6</span>
+    <h2 class="section-title">Pricing Starter Guide</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">One of the biggest mistakes new AI freelancers make? Undercharging. Here is how to price your services competitively while building toward premium rates.</p>
+
+  <h3>The Pricing Formula</h3>
+
+  <div class="pricing-box">
+    <p style="margin-bottom: 3mm; font-size: 9pt;">Your Target Project Price</p>
+    <p style="font-size: 12pt; margin-bottom: 3mm;">(Hours x Your Hourly Rate) x 1.5 = Project Price</p>
+    <p style="opacity: 0.8; font-size: 8pt; margin: 0;">The 1.5 multiplier covers revisions, communication, and buffer time.</p>
+  </div>
+
+  <h3>Entry-Level Pricing ($500-$1,500)</h3>
+  <p>When starting out, aim for these ranges:</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Service Type</th>
+        <th>Entry Level</th>
+        <th>Time to Complete</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>AI Blog Post Writing</td>
+        <td>$150-$300 per post</td>
+        <td>2-4 hours</td>
+      </tr>
+      <tr>
+        <td>AI Social Media Management</td>
+        <td>$500-$800/month</td>
+        <td>5-8 hours/month</td>
+      </tr>
+      <tr>
+        <td>AI Headshot Enhancement</td>
+        <td>$100-$250 per batch</td>
+        <td>1-3 hours</td>
+      </tr>
+      <tr>
+        <td>AI Chatbot Setup</td>
+        <td>$500-$1,000</td>
+        <td>5-10 hours</td>
+      </tr>
+      <tr>
+        <td>AI Email Sequence</td>
+        <td>$300-$600</td>
+        <td>3-5 hours</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Value-Based Pricing (When Ready)</h3>
+  <p>Once you have testimonials and proven results, shift to value-based pricing:</p>
+
+  <div class="card-grid">
+    <div class="card card-accent">
+      <h3>Calculate Client Value</h3>
+      <p style="font-size: 8.5pt;">If your work saves them $2,000/month, charging $500 is a 4x ROI. They would gladly pay $800-$1,200 for that return.</p>
+    </div>
+
+    <div class="card card-accent">
+      <h3>Price for Results</h3>
+      <p style="font-size: 8.5pt;">"This project will generate approximately $X in value for your business. My fee is $Y."</p>
+    </div>
+  </div>
+
+  <h3>When to Raise Prices</h3>
+  <ul class="numbered-list" style="font-size: 9pt;">
+    <li>You have 3+ testimonials from satisfied clients</li>
+    <li>You can demonstrate specific results (traffic up X%, time saved Y hours)</li>
+    <li>You are getting more inquiries than you can handle</li>
+    <li>You are spending less time on projects (efficiency improves)</li>
+    <li>You have specialized expertise that few others offer</li>
+  </ul>
+
+  <div class="insight">
+    <div class="label">Price Anchor</div>
+    <p>Never start with your lowest price on a call. Present your mid-tier package first. When they hesitate, offer a "starting package" at your lower rate. This makes the middle option feel reasonable.</p>
+  </div>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Your Pricing Plan</div>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Your chosen service: _______________________</p>
+    <p style="font-size: 8.5pt; margin-bottom: 3mm;">Starting price: $___________ (aim for $500+ per project)</p>
+    <p style="font-size: 8.5pt; margin-bottom: 0;">Target price (when established): $___________</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 7: SAMPLE PACKAGES ========== -->
+<section class="content-section" id="sec7">
+  <div class="section-header">
+    <span class="section-num">Section 7</span>
+    <h2 class="section-title">Sample Packages</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Structuring your services into clear packages makes it easy for clients to say yes. Here are proven package structures for common AI services.</p>
+
+  <h3>Package: AI Content Writing</h3>
+
+  <div class="three-col">
+    <div class="card" style="padding: 4mm;">
+      <h3 style="font-size: 10pt;">Starter</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$297</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 2 blog posts (1,000 words)</li>
+        <li><div class="check-box checked"></div> SEO-optimized headlines</li>
+        <li><div class="check-box checked"></div> Meta descriptions</li>
+        <li><div class="check-box checked"></div> 1 revision round</li>
+      </ul>
+    </div>
+
+    <div class="card" style="padding: 4mm; border: 1.5pt solid var(--accent);">
+      <span class="badge badge-primary" style="margin-bottom: 2mm;">Most Popular</span>
+      <h3 style="font-size: 10pt;">Professional</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$597</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 5 blog posts (1,500 words)</li>
+        <li><div class="check-box checked"></div> SEO keyword research</li>
+        <li><div class="check-box checked"></div> 2 revision rounds</li>
+        <li><div class="check-box checked"></div> 10 social snippets</li>
+        <li><div class="check-box checked"></div> Monthly strategy call</li>
+      </ul>
+    </div>
+
+    <div class="card" style="padding: 4mm;">
+      <h3 style="font-size: 10pt;">Agency</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$1,497</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 12 posts monthly</li>
+        <li><div class="check-box checked"></div> Full SEO strategy</li>
+        <li><div class="check-box checked"></div> Content calendar</li>
+        <li><div class="check-box checked"></div> Unlimited revisions</li>
+        <li><div class="check-box checked"></div> Weekly calls + Slack</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Package: AI Social Media Management</h3>
+
+  <div class="three-col">
+    <div class="card" style="padding: 4mm;">
+      <h3 style="font-size: 10pt;">Starter</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$497/mo</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 15 posts/month (1 platform)</li>
+        <li><div class="check-box checked"></div> AI-generated content</li>
+        <li><div class="check-box checked"></div> Basic hashtags</li>
+        <li><div class="check-box checked"></div> Monthly report</li>
+      </ul>
+    </div>
+
+    <div class="card" style="padding: 4mm; border: 1.5pt solid var(--accent);">
+      <span class="badge badge-primary" style="margin-bottom: 2mm;">Most Popular</span>
+      <h3 style="font-size: 10pt;">Professional</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$997/mo</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 30 posts/month (2 platforms)</li>
+        <li><div class="check-box checked"></div> Custom content + AI</li>
+        <li><div class="check-box checked"></div> Engagement responses</li>
+        <li><div class="check-box checked"></div> Bi-weekly calls</li>
+        <li><div class="check-box checked"></div> Detailed analytics</li>
+      </ul>
+    </div>
+
+    <div class="card" style="padding: 4mm;">
+      <h3 style="font-size: 10pt;">Agency</h3>
+      <p style="font-size: 16pt; font-weight: 800; color: var(--accent); margin: 3mm 0;">$1,997/mo</p>
+      <ul class="checklist" style="font-size: 8pt;">
+        <li><div class="check-box checked"></div> 60 posts/month (4 platforms)</li>
+        <li><div class="check-box checked"></div> Fully managed service</li>
+        <li><div class="check-box checked"></div> Ad copy creation</li>
+        <li><div class="check-box checked"></div> Community management</li>
+        <li><div class="check-box checked"></div> Dedicated manager</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="label">Package Psychology</div>
+    <p>Middle option should be marked "Most Popular" - 60-70% of clients choose it. Position the lower option as a "starter" and the upper as "premium" to frame the middle as the smart choice.</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 8: FIRST CLIENT ACTION PLAN ========== -->
+<section class="content-section" id="sec8">
+  <div class="section-header">
+    <span class="section-num">Section 8</span>
+    <h2 class="section-title">First Client Action Plan</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">Getting your first client is the hardest step. This plan breaks it down into manageable actions you can take starting TODAY.</p>
+
+  <h3>Week 1: Foundation</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">Day 1-2</div>
+      <div class="timeline-title">Define Your Offer</div>
+      <p style="font-size: 8.5pt;">Finalize your service, write your package descriptions, set your prices</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 3-4</div>
+      <div class="timeline-title">Create Your Portfolio</div>
+      <p style="font-size: 8.5pt;">Set up a simple landing page or Fiverr/Upwork profile with your offer</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 5-7</div>
+      <div class="timeline-title">Draft Outreach List</div>
+      <p style="font-size: 8.5pt;">Research 50 potential clients who fit your target audience</p>
+    </div>
+  </div>
+
+  <h3>Week 2: Outreach</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">Day 8-10</div>
+      <div class="timeline-title">Launch Cold Outreach</div>
+      <p style="font-size: 8.5pt;">Send 10 personalized emails/day using the scripts from Section 4</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 11-12</div>
+      <div class="timeline-title">Post on Freelance Platforms</div>
+      <p style="font-size: 8.5pt;">Create optimized profiles on Upwork, Fiverr, or Toptal</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 13-14</div>
+      <div class="timeline-title">Leverage Social Media</div>
+      <p style="font-size: 8.5pt;">Post valuable AI content on LinkedIn; engage with potential clients</p>
+    </div>
+  </div>
+
+  <h3>Week 3: Convert</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">Day 15-17</div>
+      <div class="timeline-title">Respond to Inquiries</div>
+      <p style="font-size: 8.5pt;">Reply within 24 hours to every message; book discovery calls</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 18-20</div>
+      <div class="timeline-title">Conduct Discovery Calls</div>
+      <p style="font-size: 8.5pt;">Ask qualifying questions; present your package; handle objections</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">Day 21</div>
+      <div class="timeline-title">Send Proposals</div>
+      <p style="font-size: 8.5pt;">Follow up with formal proposals to interested prospects</p>
+    </div>
+  </div>
+
+  <div class="card card-accent">
+    <h3>The One-Week Challenge</h3>
+    <p style="font-size: 9pt;">Commit to spending at least 2 hours per day on client outreach for 7 consecutive days. Send at least 50 personalized messages. Most new freelancers give up after day 2 - your persistence will set you apart.</p>
+  </div>
+
+  <div class="insight">
+    <div class="label">Reality Check</div>
+    <p>Expect a 5-10% response rate on cold outreach. Out of 50 messages, you will likely get 3-5 replies. Out of those, 1-2 may convert. That is normal. Scale your outreach volume to hit your goals.</p>
+  </div>
+</section>
+
+<!-- ========== SECTION 9: PORTFOLIO BUILDER WORKSHEET ========== -->
+<section class="content-section" id="sec9">
+  <div class="section-header">
+    <span class="section-num">Section 9</span>
+    <h2 class="section-title">Portfolio Builder Worksheet</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">You need portfolio pieces to attract clients - even when you have no paying clients yet. Here is how to build a compelling portfolio from scratch.</p>
+
+  <h3>Method 1: Pro Bono Projects</h3>
+  <p>Offer free work to friends, local businesses, or nonprofits in exchange for testimonials and portfolio pieces.</p>
+
+  <div class="card card-accent">
+    <h3>Pro Bono Target Checklist</h3>
+    <ul class="checklist" style="font-size: 9pt;">
+      <li><div class="check-box"></div> Local restaurant or coffee shop (they need content!)</li>
+      <li><div class="check-box"></div> Friend's startup (freshest content, easy to approach)</li>
+      <li><div class="check-box"></div> Nonprofit organization (meaningful cause + flexible clients)</li>
+      <li><div class="check-box"></div> Online community you are active in</li>
+      <li><div class="check-box"></div> Local business association</li>
+    </ul>
+  </div>
+
+  <h3>Method 2: Speculative Portfolio Pieces</h3>
+  <p>Create fictional but realistic portfolio pieces that showcase your skills without a real client.</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>If Your Service Is...</th>
+        <th>Create This Portfolio Piece</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>AI Content Writing</td>
+        <td>3 blog posts on a trending topic in your niche</td>
+      </tr>
+      <tr>
+        <td>AI Social Media</td>
+        <td>1-month content calendar for a fictional SaaS brand</td>
+      </tr>
+      <tr>
+        <td>AI Headshots/Graphics</td>
+        <td>5 pieces using mock brand guidelines (create a fictional brand)</td>
+      </tr>
+      <tr>
+        <td>AI Chatbot Setup</td>
+        <td>Demo chatbot on your own website with sample responses</td>
+      </tr>
+      <tr>
+        <td>AI Automation</td>
+        <td>Video walkthrough of a workflow you built for yourself</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Method 3: Before/After Showcases</h3>
+  <p>Document your own improvements to show transformation potential:</p>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>Before</h3>
+      <p style="font-size: 8.5pt;">Old version of content/process</p>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Raw data / first draft</li>
+        <li><div class="check-box"></div> Manual process</li>
+        <li><div class="check-box"></div> Time-intensive method</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>After</h3>
+      <p style="font-size: 8.5pt;">Improved version with AI</p>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Polished final result</li>
+        <li><div class="check-box"></div> Automated/simplified process</li>
+        <li><div class="check-box"></div> Time saved shown</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Your Portfolio Pieces</h3>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Portfolio Piece #1</div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Type: _______________________</p>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Description of work:</p>
+    <div class="worksheet-lines"></div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Link/Location:</p>
+    <div class="worksheet-lines"></div>
+  </div>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Portfolio Piece #2</div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Type: _______________________</p>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Description of work:</p>
+    <div class="worksheet-lines"></div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Link/Location:</p>
+    <div class="worksheet-lines"></div>
+  </div>
+
+  <div class="worksheet">
+    <div class="worksheet-header">Portfolio Piece #3</div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Type: _______________________</p>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Description of work:</p>
+    <div class="worksheet-lines"></div>
+    <p style="font-size: 8.5pt; margin-bottom: 2mm;">Link/Location:</p>
+    <div class="worksheet-lines"></div>
+  </div>
+</section>
+
+<!-- ========== SECTION 10: 7-DAY LAUNCH MAP ========== -->
+<section class="content-section" id="sec10">
+  <div class="section-header">
+    <span class="section-num">Section 10</span>
+    <h2 class="section-title">7-Day Launch Map</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <p class="lead">This is your complete launch week plan. Follow each day action to go from zero to having paying clients by day 7.</p>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">Day 1: Monday</div>
+      <div class="timeline-title">Set Up Your Foundation</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Choose your ONE AI service</li>
+        <li><div class="check-box"></div> Create your service packages with pricing</li>
+        <li><div class="check-box"></div> Set up PayPal or Stripe for payments</li>
+        <li><div class="check-box"></div> Draft your client intake form</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 2: Tuesday</div>
+      <div class="timeline-title">Build Your Portfolio</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Create 3 portfolio pieces</li>
+        <li><div class="check-box"></div> Set up a simple landing page or service page</li>
+        <li><div class="check-box"></div> Create a professional email signature</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 3: Wednesday</div>
+      <div class="timeline-title">Prepare Your Outreach</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Research 30 potential clients</li>
+        <li><div class="check-box"></div> Personalize outreach scripts for your service</li>
+        <li><div class="check-box"></div> Prepare your email template</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 4: Thursday</div>
+      <div class="timeline-title">Launch Platform Profiles</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Create or optimize your Upwork/Fiverr profile</li>
+        <li><div class="check-box"></div> Post your first gig or proposal</li>
+        <li><div class="check-box"></div> Connect your portfolio to your profile</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 5: Friday</div>
+      <div class="timeline-title">Start Outreach</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Send first 10 personalized outreach emails</li>
+        <li><div class="check-box"></div> Post valuable content on LinkedIn</li>
+        <li><div class="check-box"></div> Join relevant Facebook groups or communities</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 6: Saturday</div>
+      <div class="timeline-title">Follow Up & Convert</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Follow up on all Day 5 outreach</li>
+        <li><div class="check-box"></div> Respond to any incoming messages within 2 hours</li>
+        <li><div class="check-box"></div> Book discovery calls with interested prospects</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Day 7: Sunday</div>
+      <div class="timeline-title">Launch & Celebrate</div>
+      <ul class="checklist" style="font-size: 8.5pt;">
+        <li><div class="check-box"></div> Send 10 more outreach emails</li>
+        <li><div class="check-box"></div> Continue engaging on social platforms</li>
+        <li><div class="check-box"></div> Review the week: what worked, what to improve</li>
+        <li><div class="check-box"></div> Celebrate your launch!</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="conclusion">
+    <h3>Week 2+: Scale What Works</h3>
+    <p>Whatever generated responses in Week 1 - do more of it. Double down on successful outreach methods, optimize your conversions, and start building testimonials. Your first paying client is closer than you think!</p>
+  </div>
+</section>
+
+<!-- ========== FINAL PAGE: NEXT STEPS ========== -->
+<section class="final-page">
+  <h1>Your AI Side Hustle<br>Starts Today</h1>
+  <p>You have got the roadmap. You know the steps. Now it is time to take action. Your first client is waiting - go find them.</p>
+
+  <div class="next-steps">
+    <h3>Next Steps:</h3>
+    <ol>
+      <li>Complete all worksheets in this document</li>
+      <li>Follow the 7-Day Launch Map exactly</li>
+      <li>Reach out to at least 10 prospects per day</li>
+      <li>Celebrate your first paying client!</li>
+    </ol>
+  </div>
+
+  <div class="bonus-card">
+    <h2>Ready for the Full Experience?</h2>
+    <p>Get additional templates, scripts, and video training</p>
+    <div class="cta-price">$67 <span>Professional Package</span></div>
+    <p style="font-size: 8pt; opacity: 0.8;">Includes: All templates + 30 scripts + Sample packages + Video training</p>
+  </div>
+
+  <p style="margin-top: 10mm; font-size: 8pt; color: var(--muted);">
+    Copyright 2026 AI Side Hustle Map. All rights reserved.<br>
+    This document is for personal use only.
+  </p>
+</section>
+
+</body>
+</html>
